@@ -32,7 +32,7 @@ const jsonLd = {
 
 export default function Home() {
   const title =
-    '16-Seater Minibus Hire Bolton, Wigan & Manchester | Oakdale Travel';
+    'Private Group Minibus Hire | Bolton & North West | Oakdale Travel';
 
   const description =
     '16-seater minibus hire with a driver across Bolton, Wigan, Manchester and the North West for weddings, race days, concerts, sporting events, day trips, nights out and group travel.';
@@ -67,7 +67,7 @@ export default function Home() {
 
         <section className="max-w-4xl">
           <h1 className="text-3xl md:text-5xl font-semibold tracking-tight">
-            16-Seater Minibus Hire With Driver Across Bolton, Wigan & Manchester
+            Private Group Minibus Hire Across the North West
           </h1>
 
           <p className="mt-5 text-lg leading-8 text-black/80">
@@ -94,6 +94,21 @@ export default function Home() {
         </section>
 
         <QuickQuote sourcePage="/" />
+
+        <section className="mt-8" aria-label="Popular local minibus routes">
+          <h2 className="text-xl font-semibold">Minibus Hire Near You</h2>
+          <p className="mt-3 leading-7 text-black/80">
+            Based in Bolton, we collect groups across Greater Manchester and
+            the North West. Choose your pickup area or airport route for
+            more specific booking information.
+          </p>
+          <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-3">
+            <li><Link href="/areas/bolton" className="underline font-medium">Minibus hire in Bolton</Link></li>
+            <li><Link href="/areas/wigan" className="underline font-medium">Minibus hire in Wigan</Link></li>
+            <li><Link href="/areas/manchester" className="underline font-medium">Minibus hire in Manchester</Link></li>
+            <li><Link href="/airport-transfers/bolton-to-manchester-airport" className="underline font-medium">Bolton to Manchester Airport minibus</Link></li>
+          </ul>
+        </section>
 
         <section className="mt-14">
           <h2 className="text-2xl md:text-3xl font-semibold">
