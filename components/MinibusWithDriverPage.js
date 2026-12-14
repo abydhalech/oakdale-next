@@ -8,10 +8,10 @@ export default function MinibusWithDriverPage() {
   const canonical = `${siteUrl}/services/minibus-with-driver-hire`;
 
   const title =
-    'Minibus Hire With Driver | Bolton, Wigan & Manchester | Oakdale Travel';
+    'Minibus Hire With Driver | Private & Return Trips | Oakdale Travel';
 
   const description =
-    'Minibus hire with a driver across Bolton, Wigan, Manchester and the North West for weddings, race days, concerts, sporting events, family travel, day trips, nights out and group journeys.';
+    'Book a private minibus with driver for one-way, return or multi-stop journeys from Bolton, Wigan and Manchester. Request a quote for your group itinerary.';
 
   const jsonLd = [
     {

@@ -11,7 +11,7 @@ export default function BoltonAreaPage() {
     'Minibus Hire Bolton | 16-Seater With Driver | Oakdale Travel';
 
   const description =
-    'Minibus hire in Bolton with a driver. 16-seater transport for weddings, race days, concerts, sporting events, family travel, day trips, nights out, airports and group journeys.';
+    'Book a local Bolton minibus with driver for up to 16 passengers. Get a quote for return journeys, airport transfers, weddings and group days out.';
 
   const jsonLd = [
     {
@@ -280,10 +280,26 @@ export default function BoltonAreaPage() {
           </p>
 
           <p className="mt-4 max-w-4xl leading-7 text-gray-700">
-            We can collect your group from one agreed location or discuss
-            multiple pickup points where this is practical for the journey.
-            Longer-distance journeys from Bolton to destinations elsewhere in
-            the UK can also be quoted.
+            Our operating base is at Cambrian Business Park, Bolton BL3 6JF.
+            We arrange collection at your agreed pickup address rather than
+            asking your group to travel to our base. We can also discuss
+            multiple stops where practical.
+          </p>
+          <h3 className="mt-6 text-xl font-semibold">Planning and pricing your Bolton journey</h3>
+          <p className="mt-3 max-w-4xl leading-7 text-gray-700">
+            For a local pickup, provide the full postcode, the number of
+            passengers and the destination. For a return booking, include
+            the collection time as well as the time you need to arrive.
+            Distance, waiting time, additional stops and luggage requirements
+            affect the quotation. If you are travelling to Manchester Airport,
+            use our <Link href="/airport-transfers/bolton-to-manchester-airport" className="underline font-semibold">Bolton to Manchester Airport transfer guide</Link> for
+            flight and luggage planning.
+          </p>
+          <p className="mt-3 max-w-4xl leading-7 text-gray-700">
+            Our published customer feedback includes a music and racing trip
+            to Haydock and a return journey for the grand final at Old
+            Trafford. For similar trips, tell us the venue, event date and
+            expected finish time so we can plan your return pickup.
           </p>
         </section>
 
