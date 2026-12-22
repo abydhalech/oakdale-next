@@ -277,6 +277,29 @@ export default function AreaPage({ area }) {
             destination, required dates and times, passenger count and any
             luggage or additional journey requirements.
           </p>
+
+          <ul className="mt-4 space-y-2">
+            <li>
+              <Link href="/services/wedding-transport-hire" className="underline font-semibold">
+                Wedding minibus hire from {area}
+              </Link>
+            </li>
+            <li>
+              <Link href="/services/private-hire-for-family-events" className="underline font-semibold">
+                Family and group private hire from {area}
+              </Link>
+            </li>
+            <li>
+              <Link href="/services/day-trips-and-excursions" className="underline font-semibold">
+                Day trip minibus hire from {area}
+              </Link>
+            </li>
+            <li>
+              <Link href="/services/group-nights-out-transport" className="underline font-semibold">
+                Group nights out transport from {area}
+              </Link>
+            </li>
+          </ul>
         </section>
 
         <section className="mt-14 border-t pt-10">
