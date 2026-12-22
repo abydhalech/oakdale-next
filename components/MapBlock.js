@@ -2,8 +2,6 @@
 import { useState } from 'react';
 import { address, gmbUrl } from './utils';
 
-// Optional: drop a small JPEG/WebP preview at /public/map-preview.jpg (e.g. a screenshot)
-// If you don't have one yet, the component still works (it just shows a grey box).
 
 export default function MapBlock() {
   const [showMap, setShowMap] = useState(false);
@@ -26,14 +24,6 @@ export default function MapBlock() {
             className="absolute inset-0 w-full h-full flex items-center justify-center"
             aria-label="Load interactive map"
           >
-            {/* Optional preview image if you add /public/map-preview.jpg */}
-            <img
-              src="/map-preview.jpg"
-              alt="Map preview"
-              className="w-full h-full object-cover"
-              loading="lazy"
-              onError={(e) => { e.currentTarget.style.display = 'none'; }}
-            />
             <span className="px-4 py-2 rounded-lg bg-black text-white text-sm absolute">
               Load interactive map
             </span>
