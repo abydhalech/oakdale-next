@@ -32,7 +32,7 @@ const jsonLd = {
 
 export default function Home() {
   const title =
-    'Private Group Minibus Hire | Bolton & North West | Oakdale Travel';
+    'Minibus Hire Bolton & North West | 16-Seater With Driver | Oakdale Travel';
 
   const description =
     '16-seater minibus hire with a driver across Bolton, Wigan, Manchester and the North West for weddings, race days, concerts, sporting events, day trips, nights out and group travel.';
@@ -67,12 +67,12 @@ export default function Home() {
 
         <section className="max-w-4xl">
           <h1 className="text-3xl md:text-5xl font-semibold tracking-tight">
-            Private Group Minibus Hire Across the North West
+            Minibus Hire in Bolton and the North West
           </h1>
 
           <p className="mt-5 text-lg leading-8 text-black/80">
-            Oakdale Travel provides 16-seater minibus hire with a driver for
-            groups across Bolton, Wigan, Manchester and the wider North West.
+            Based in Bolton, Oakdale Travel provides 16-seater minibus hire
+            with a driver, covering Wigan, Manchester and the whole North West.
           </p>
 
           <p className="mt-4 leading-7 text-black/80">
