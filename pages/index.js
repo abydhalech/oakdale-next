@@ -72,7 +72,7 @@ export default function Home() {
 
           <p className="mt-5 text-lg leading-8 text-black/80">
             Based in Bolton, Oakdale Travel provides 16-seater minibus hire
-            with a driver, covering Wigan, Manchester and the whole North West.
+            with a driver, covering Wigan, Salford, Manchester and the whole North West.
           </p>
 
           <p className="mt-4 leading-7 text-black/80">
